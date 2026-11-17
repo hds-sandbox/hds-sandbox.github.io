@@ -1,22 +1,13 @@
 [
   {
-    "listing": "/contact/contact.html",
-    "items": [
-      "/cards/AlbaMartinez.html",
-      "/cards/JakobSkelmose.html",
-      "/cards/JenniferBartell.html",
-      "/cards/lev.html",
-      "/cards/SamueleSoraggi.html"
-    ]
-  },
-  {
     "listing": "/news.html",
     "items": [
-      "/news/upcoming/2026-10-19-pAIBio.html",
-      "/news/upcoming/2026-10-28-bulk.html",
-      "/news/upcoming/2026-11-09-genomics.html",
       "/news/upcoming/2027-03-21-hpcLaunch.html",
+      "/news/upcoming/2027-10-19-pAIBio.html",
       "/news/upcoming/2027-05-11-hpcPipes.html",
+      "/news/past/2026-11-09-genomics.html",
+      "/news/past/2026-10-28-bulk.html",
+      "/news/past/2026-10-19-pAIBio.html",
       "/news/past/2026-06-11-hpcPipes.html",
       "/news/past/2026-06-10-reprod.html",
       "/news/past/2026-05-21-hpcLaunch.html",
@@ -57,6 +48,16 @@
       "/news/past/2022-06-01-genomics-au.html",
       "/news/past/2022-04-22-basicpm-wrapup.html",
       "/news/past/2022-01-04-basicpm.html"
+    ]
+  },
+  {
+    "listing": "/contact/contact.html",
+    "items": [
+      "/cards/AlbaMartinez.html",
+      "/cards/JakobSkelmose.html",
+      "/cards/JenniferBartell.html",
+      "/cards/lev.html",
+      "/cards/SamueleSoraggi.html"
     ]
   }
 ]
