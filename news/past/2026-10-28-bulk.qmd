@@ -7,10 +7,8 @@ date: 2026-10-28
 Dates: "26-29 October 2026"
 Location: "University of Copenhagen"
 categories: [Bulk RNAseq, nf-core, DESeq2]
-description: "Opening soon"
 ---
 
-Register: **Opening soon**.
 
 This workshop contains a basic tutorial on how to approach bioinformatics analyses of bulk RNAseq data, starting from the count matrix.
 

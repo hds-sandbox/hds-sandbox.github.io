@@ -3,13 +3,14 @@ title: "HPC-Pipes"
 image: "../../images/HPC.png"
 author: "ARM"
 Organizers: A.Refoyo
-date: 2027-05-11
+date: 2027-05-20
+Dates: "20-21 May 2027"
 Location: "University of Copenhagen"
 categories: [snakemake, nextflow, conda, docker, KU]
-description: "Opening soon"
+description: "Register now"
 ---
 
-Register: **Opening soon**. 
+Register: https://eventsignup.ku.dk/hpc-pipesmay2027.
 
 The course HPC-Pipes introduces best practices for setting up, running, and sharing reproducible bioinformatics pipelines and workflows, with a strong emphasis on Snakemake for practical exercises. Rather than focusing on specific tools for bioinformatics analysis, we will cover the entire process of building a robust pipeline—applicable to any data type—using workflow languages, environment/package managers, optimized HPC resources, and FAIR principles for data and tool management. By the end of the course, participants will be equipped to design custom pipelines tailored to their analysis needs.
 
