@@ -6,12 +6,8 @@ website:
   navbar:
     logo: /img/logo.png
     left:
-      - href: index.qmd
-        text: Home
       - href: news.qmd
         text: News
-      - href: access/index.qmd
-        text: HPC access
       - href: modules/index.qmd
         text: Modules
 #      - href: workshop/workshop_conf.qmd
@@ -20,8 +16,6 @@ website:
         menu:
           - href: datasets/datapolicy.qmd
           - href: datasets/synthdata.qmd
-      - href: about/about.qmd
-        text: About
       - href: contact/contact.qmd
         text: Contact
 

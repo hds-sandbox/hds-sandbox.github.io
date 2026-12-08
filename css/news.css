@@ -1,0 +1,49 @@
+/* News page */
+:root { --site-blue: #4266A1; }
+body.quarto-dark { --site-blue: #7FA3DB; }
+
+#listing-upcoming_event, #listing-past_event { margin-bottom: 2.5rem; }
+
+/* upcoming event cards */
+#listing-upcoming_event .card {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-top: 4px solid var(--site-blue);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+#listing-upcoming_event .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(66, 102, 161, 0.3);
+}
+/* show the whole round icon, centred on a soft tinted band */
+#listing-upcoming_event .card-img-top {
+  margin: 0;
+  padding: 1.25rem 0;
+  background-color: rgba(66, 102, 161, 0.08);
+  text-align: center;
+}
+#listing-upcoming_event .card-img-top img {
+  width: auto !important;
+  height: 130px !important;
+  object-fit: contain;
+  border-radius: 50%;
+}
+#listing-upcoming_event .card-title { color: var(--site-blue); font-weight: bold; }
+#listing-upcoming_event .listing-date {
+  font-weight: bold;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+#listing-upcoming_event .listing-categories .listing-category {
+  border-color: var(--site-blue);
+  color: var(--site-blue);
+  border-radius: 999px;
+}
+
+/* past events table */
+#listing-past_event table { font-size: 0.92em; }
+#listing-past_event thead th { border-bottom: 2px solid var(--site-blue); }
+#listing-past_event td:first-child a { font-weight: 500; color: var(--site-blue); }
+#listing-past_event .quarto-listing-filter { max-width: 300px; }

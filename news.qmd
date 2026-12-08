@@ -3,12 +3,15 @@ title: "News"
 format:
   html:
     page-layout: full
+    toc: false
+css: css/news.css
 listing:
   - id: "upcoming_event"
-    image-height: auto
-    grid-columns: 4
+    image-height: 160px
+    grid-columns: 3
     image-placeholder: "./img/logo.png"
-    fields: [image,title, description,categories, date]
+    fields: [image, date, title, description, categories]
+    date-format: "D MMM YYYY"
     contents: news/upcoming/*.qmd
     type: grid
     sort:
@@ -16,12 +19,26 @@ listing:
   - id: "past_event"
     fields: [title, Dates, Location, Organizers]
     field-display-names:
-      title: "Event title"
+      title: "Event"
     contents: news/past/*.qmd
     type: table
+    table-hover: true
+    table-striped: true
+    filter-ui: true
+    sort-ui: false
+    page-size: 15
     sort:
-      - "date desc"  
+      - "date desc"
 ---
 
+Sandbox data scientists routinely lead or contribute to courses and workshops at host universities in Denmark.
 
-Sandbox data scientists routinely lead or contribute to courses and workshops at host universities in Denmark. Check out upcoming events here! All our past events are listed in the table below. 
+## Upcoming events
+
+::: {#upcoming_event}
+:::
+
+## Past events
+
+::: {#past_event}
+:::

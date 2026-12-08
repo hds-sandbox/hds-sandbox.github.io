@@ -35,73 +35,88 @@ css: ../css/styles.css
 :::
 
 
-Sandbox resources have been organized as training modules focused on key topics in health data science. We are constantly adding additional resources and have plans to create additional modules on medical imaging and wearable device data. Feel free to adapt these resources for your own purposes (with credit to the National Health Data Science Sandbox project and other projects they acknowledge in the specific materials).
+Training modules on key topics in health data science, free to reuse with credit to the National Health Data Science Sandbox. [Email us](mailto:nhds_sandbox@sund.ku.dk) with questions or workshop ideas!
 
-You can **access our training modules** through:
+::: {.callout-tip collapse="true"}
+## How to access our training modules
 
 + **In-person workshops and courses** at host universities (check [News](../news.qmd) for announcements)
 + Course/workshop repositories on our **[GitHub page](https://github.com/hds-sandbox)** - some tool assembly may be required!
-+ Independently accessible **Sandbox apps on [UCloud](https://cloud.sdu.dk)**, the academic (interactive) HPC at the University of Southern Denmark
++ Independently accessible **Sandbox apps on [UCloud](https://cloud.sdu.dk)**, the academic (interactive) HPC at the University of Southern Denmark (see our [UCloud guide](../access/UCloud.qmd))
 + Independently accessible **Sandbox apps on [GenomeDK](https://genome.au.dk)**, the bioinformatics high-throughput HPC at University of Aarhus
 + Virtual machines deployed on the **[Course Platform](https://www.computerome.dk/solutions/course-platform) at Computerome**, the academic HPC at the Technical University of Denmark (Sandbox rollout still under development!)
-**tutorials and guides** and **popular tools for analysis and visualization**. [Email us](mailto:nhds_sandbox@sund.ku.dk) with any questions, comments, or suggestions for new workshops!
-
-&nbsp;
+:::
 
 ## HPC Lab and data management {#sandbox-hpc}
 
-Computing skills are an important foundation for health data science (and using the above training modules), but formal training is often lacking as biomedical researchers navigate increasingly difficult computational tasks in their projects. These skills range from programming to the use of high-performance computers (HPC) to proper research data management.
+Programming, HPC and research data management: the foundations of health data science.
 
-- [RDM for biodata](https://hds-sandbox.github.io/RDM_biodata_course) (workshop on how to handle NGS data following simple guidelines to increase the FAIRability of your data)
-- [HPC-Lab](https://hds-sandbox.github.io/HPC-lab/)
-  - [HPC launch](https://hds-sandbox.github.io/HPC-lab/develop/hpc-intro.html)
-  - [HPC pipes](https://hds-sandbox.github.io/HPC-lab/develop/p0-intro.html)
-- [GenomeDK Workshop Resources (AU)](https://hds-sandbox.github.io/GDKworkshops/)
-- [HeaDS DataLab workshop materials (KU)](https://center-for-health-data-science.github.io/index.html) (workshops for programming and good practices developed by the Center for Health Data Science at the University of Copenhagen, which are sometimes co-taught by Sandbox staff! Includes **R**, **python**, **bash**, and **git**!)
+::: {.module-grid}
+[[RDM for biodata]{.mc-title}[Make your NGS data FAIR with simple guidelines.]{.mc-desc}](https://hds-sandbox.github.io/RDM_biodata_course){.module-card}
 
+[[HPC-Lab]{.mc-title}[Hub for all HPC training materials.]{.mc-desc}](https://hds-sandbox.github.io/HPC-lab/){.module-card}
+
+[[HPC launch]{.mc-title}[Get started with high-performance computing.]{.mc-desc}](https://hds-sandbox.github.io/HPC-lab/develop/hpc-intro.html){.module-card}
+
+[[HPC pipes]{.mc-title}[Build and run computational pipelines on HPC.]{.mc-desc}](https://hds-sandbox.github.io/HPC-lab/develop/p0-intro.html){.module-card}
+
+[[GenomeDK workshops]{.mc-title}[Workshops for GenomeDK users (AU).]{.mc-desc}](https://hds-sandbox.github.io/GDKworkshops/){.module-card}
+
+[[HeaDS DataLab workshops]{.mc-title}[R, Python, bash and git workshops (KU).]{.mc-desc}](https://center-for-health-data-science.github.io/index.html){.module-card}
+:::
 
 ## Genomics {#genomics}
 
-Genomics is the study of genomes, the complete set of an organism's DNA. Genomics research now encompasses functional and structural studies, epigenomics, and metagenomics, and genomic medicine is under active implementation and extension in the health sector.
+The study of genomes, an organism's complete set of DNA.
 
-**Use the [Genomics Sandbox App](https://cloud.sdu.dk/app/jobs/create?app=genomics) on UCloud to explore the resources below:**
+[Open the Genomics Sandbox App on UCloud →](https://cloud.sdu.dk/app/jobs/create?app=genomics){.app-link}
 
-- [Introduction to Next Generation Sequencing data](https://hds-sandbox.github.io/NGS_summer_course_Aarhus/) (last update: June 2025)
-- [Introduction to Population Genomics](https://hds-sandbox.github.io/PopulationGenomicsCourse/) (implementation of a course by Prof. Kasper Munch of Aarhus University) (last update: March 2025)
-- [Introduction to GWAS](https://hds-sandbox.github.io/GWAS_course/) (last update: Autumn 2026)
+::: {.module-grid}
+[[Introduction to NGS data]{.mc-title}[Next Generation Sequencing data analysis.]{.mc-desc}[Updated June 2025]{.mc-date}](https://hds-sandbox.github.io/NGS_summer_course_Aarhus/){.module-card}
 
+[[Population Genomics]{.mc-title}[Based on Prof. Kasper Munch's course (AU).]{.mc-desc}[Updated March 2025]{.mc-date}](https://hds-sandbox.github.io/PopulationGenomicsCourse/){.module-card}
+
+[[Introduction to GWAS]{.mc-title}[Genome-wide association studies.]{.mc-desc}[Updated Autumn 2026]{.mc-date}](https://hds-sandbox.github.io/GWAS_course/){.module-card}
+:::
 
 ## Transcriptomics {#transcriptomics}
 
-Transcriptomics is the study of transcriptomes, which investigates RNA transcripts within a cell or tissue to determine what genes are being expressed and in what proportion. These RNA transcripts include mRNAs, tRNA, rRNA, and other non-coding RNA present in a cell.
+The study of RNA transcripts, revealing which genes are expressed and how much.
 
-**Use the [Transcriptomics Sandbox App](https://cloud.sdu.dk/app/jobs/create?app=transcriptomics) on UCloud to explore these resources:**
+[Open the Transcriptomics Sandbox App on UCloud →](https://cloud.sdu.dk/app/jobs/create?app=transcriptomics){.app-link}
 
-- [Bulk RNAseq](https://hds-sandbox.github.io/bulk_RNAseq_course/develop/) (last update: Autumn 2026)
-- [Single-Cell RNAseq](https://hds-sandbox.github.io/scRNASeq_course/) (last update: May 2025)
-- Cirrocumulus (a popular tool for visualizing different types of RNA-seq data and downstream analysis)
-- RNAseq in RStudio (RStudio session with pre-installed RNAseq analysis packages for exploring with your own uploaded data)
+::: {.module-grid}
+[[Bulk RNAseq]{.mc-title}[Bulk RNA sequencing analysis.]{.mc-desc}[Updated Autumn 2026]{.mc-date}](https://hds-sandbox.github.io/bulk_RNAseq_course/develop/){.module-card}
 
+[[Single-Cell RNAseq]{.mc-title}[Single-cell RNA sequencing analysis.]{.mc-desc}[Updated May 2025]{.mc-date}](https://hds-sandbox.github.io/scRNASeq_course/){.module-card}
+
+[[Cirrocumulus]{.mc-title}[Visualize RNA-seq data (in the Transcriptomics app).]{.mc-desc}](https://cloud.sdu.dk/app/jobs/create?app=transcriptomics){.module-card}
+
+[[RNAseq in RStudio]{.mc-title}[Analyse your own data (in the Transcriptomics app).]{.mc-desc}](https://cloud.sdu.dk/app/jobs/create?app=transcriptomics){.module-card}
+:::
 
 ## Proteomics {#proteomics}
 
-Proteomics is the study of proteins that are produced by an organism. Proteomics allows us to analyze protein composition and structure, which have great importance in determining their function.
+The study of the proteins an organism produces, their composition and structure.
 
-**Check the [Sandbox Proteomics Hub](https://hds-sandbox.github.io/proteomics-sandbox/index.html) to explore the proteomics resources of HDS Sandbox:**
+[Explore the Sandbox Proteomics Hub →](https://hds-sandbox.github.io/proteomics-sandbox/index.html){.app-link}
 
-- [Introduction to Clinical Proteomics](https://hds-sandbox.github.io/proteomics-sandbox/TeachingModule/teachingmodule.html)
-- [Data annotation in proteomics](https://hds-sandbox.github.io/proteomics-sandbox/sdrf.standalone.html)
-- [The Proteomics Sandbox UCloud app](https://hds-sandbox.github.io/proteomics-sandbox/ucloud.html)
+::: {.module-grid}
+[[Clinical Proteomics]{.mc-title}[Introduction to clinical proteomics.]{.mc-desc}](https://hds-sandbox.github.io/proteomics-sandbox/TeachingModule/teachingmodule.html){.module-card}
 
-We also offer a tutorial on UCloud's [ColabFold app](https://cloud.sdu.dk/app/jobs/create?app=colabfold), a tool that allows predictions with AlphaFold2 or RoseTTAFold.
+[[Data annotation]{.mc-title}[Annotating proteomics data with SDRF.]{.mc-desc}](https://hds-sandbox.github.io/proteomics-sandbox/sdrf.standalone.html){.module-card}
 
-- [ColabFold Intro](https://hds-sandbox.github.io/proteomics-sandbox/colabfold.html) (last update: September 2024)
+[[Proteomics UCloud app]{.mc-title}[Guide to the Proteomics Sandbox app on UCloud.]{.mc-desc}](https://hds-sandbox.github.io/proteomics-sandbox/ucloud.html){.module-card}
+
+[[ColabFold intro]{.mc-title}[Structure prediction with AlphaFold2 on UCloud.]{.mc-desc}[Updated September 2024]{.mc-date}](https://hds-sandbox.github.io/proteomics-sandbox/colabfold.html){.module-card}
+:::
 
 ## Electronic Health Records {#EHC}
 
-Health and administrative data collected through healthcare systems, public registries, and research studies are valuable resources for data science and predictive modelling, including applications such as dynamic risk prediction in healthcare. Because these datasets often contain sensitive personal information, access is typically subject to strict governance and privacy protections. In some cases, curated subsets of data are made available through disease-specific or population-based registries to support research, quality improvement, and methodological development.
+Health and registry data for predictive modelling, often sensitive and under strict access governance.
 
-- [Dynamic Risk Prediction](https://hds-sandbox.github.io/Dyn_Risk_Pred_Course/)
-- Chronic Lymphocytic Leukemia synthetic dataset created for use in "Fra realworld data til personlig medicin", a course from the University of Copenhagen's [MS in Personlig Medicin](https://personligmedicin.ku.dk/) (last update: January 2023)
-- [Synthetic Data](../datasets/synthdata.qmd) for more information.
+::: {.module-grid}
+[[Dynamic Risk Prediction]{.mc-title}[Predictive modelling with health records data.]{.mc-desc}](https://hds-sandbox.github.io/Dyn_Risk_Pred_Course/){.module-card}
 
+[[Synthetic data]{.mc-title}[Synthetic datasets, incl. a leukemia (CLL) dataset.]{.mc-desc}[Updated January 2023]{.mc-date}](../datasets/synthdata.qmd){.module-card}
+:::
