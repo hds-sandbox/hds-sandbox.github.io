@@ -44,3 +44,5 @@ vignettes/*.pdf
 _site
 site_libs
 .codegpt
+# IDE settings
+.idea/

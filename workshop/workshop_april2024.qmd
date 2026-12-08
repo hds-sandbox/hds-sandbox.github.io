@@ -80,7 +80,7 @@ Our first choice is to provide all the **training materials, tutorials, and tool
 &nbsp;
 
 :::{.callout-note}
-Our apps can run on other clusters, simply by pulling a so-called `docker container`. You only need to have either `docker` or `singularity` installed on the cluster. `GenomeDK` supports `singularity` and thus can run our learning material as well. Ask us if you want to help the apps out of `uCloud`. Instructions will soon be available within our [HPC access instructions](../access/genomedk.qmd).
+Our apps can run on other clusters, simply by pulling a so-called `docker container`. You only need to have either `docker` or `singularity` installed on the cluster. `GenomeDK` supports `singularity` and thus can run our learning material as well. Ask us if you want to help the apps out of `uCloud`. Instructions will soon be available within our [HPC access instructions](../access/index.qmd).
 :::
 
 ## Our OMICS apps
